@@ -1,0 +1,10 @@
+{
+  "_como_usar": "Abra o workflow no ComfyUI, ative o modo desenvolvedor e use Workflow > Export (API). Troque os números abaixo pelos IDs dos nós do seu arquivo.",
+  "prompt": ["6", "text"],
+  "negativo": ["7", "text"],
+  "imagem": ["52", "image"],
+  "seed": ["57", "noise_seed"],
+  "largura": ["50", "width"],
+  "altura": ["50", "height"],
+  "prefixo_saida": ["58", "filename_prefix"]
+}

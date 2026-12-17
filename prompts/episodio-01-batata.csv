@@ -1,0 +1,15 @@
+clipe,cena,prompt_keyframe,prompt_movimento,modo
+01,1. Gancho,"close-up of a single potato on a wooden kitchen table, soft window light",,flf2v_inicio
+02,1. Gancho,"snowy Andean peaks at 4000 meters, high plateau, dramatic clouds","fast smooth transition, camera pulls back and rises, potato dissolves into mountain landscape",flf2v
+03,2. Origem,"aerial view of Lake Titicaca, deep blue water, high Andean plateau, terraced hills","slow aerial drift forward, light clouds moving, sun glinting on the water",i2v
+04,2. Origem,"ancient Andean farmers in woven wool clothing digging small wild potatoes with a foot plow (chaquitaclla), mountains behind","farmers digging rhythmically, wind moving their clothing, slow camera pan right",i2v
+05,3. Usos,"dozens of colorful native Andean potatoes, purple, red, yellow, black, arranged on a woven textile, top view","slow top-down rotation, gentle push-in, potatoes slightly rolling",i2v
+06,3. Usos,Andean people stepping barefoot on potatoes spread on frosty ground at night under a starry sky,"people stepping on potatoes, frost sparkling, night sky slowly brightening into morning sun",i2v
+07,4. Incas,"rows of Inca stone storehouses on a mountainside, terraced fields below, llama caravan carrying sacks","llamas walking along the path, slow lateral tracking shot, clouds drifting",i2v
+08,5. Viagem,"antique parchment map of South America and the Atlantic Ocean, small 16th century Spanish galleon near the Peruvian coast","galleon sails across the map leaving a glowing golden dotted line toward the Canary Islands and Spain, camera follows",i2v
+09,6. Desconfiança,"16th century European village market, peasants staring suspiciously at a basket of potatoes, nightshade plant silhouette in the background","peasants lean in and frown, one picks up a potato and sniffs it, slow push-in",i2v
+10,7. Adoção,"parchment map of Europe with small potato fields drawn over Ireland, Prussia, France and Russia","potato fields light up one by one from west to east, golden glow spreading, slow zoom out",i2v
+11,7. Adoção,18th century European farmers harvesting potatoes in a wide green field at sunset,"farmers lifting potatoes into baskets, camera slowly rises above the field",i2v
+12,8. Fome,"Irish potato field in 1845, blackened wilting plants, grey rainy sky, a family standing in silence at the edge, muted desaturated colors","rain falling, plants slowly wilting and darkening, very slow push-in, no other movement",i2v
+13,9. Hoje,"modern potato harvest machine in a vast field, and a potato plant growing inside a space station module (split composition top and bottom)","machine moving through field on top half, potato leaves gently swaying in microgravity on bottom half",i2v
+14,10. Final,"Brazilian street market stall with a blank wooden sign, the small purple potato mascot on the counter looking at a puddle that reflects the Andes mountains","mascot turns toward the puddle, reflection ripples and becomes clearer, warm light, slow push-in",i2v
