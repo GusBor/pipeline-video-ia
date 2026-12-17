@@ -80,4 +80,4 @@ pipeline-video-ia/
 ComfyUI · Wan 2.2 · Flux / Qwen-Image · DaVinci Resolve · Python
 
 ## Autor
-Gustavo · [LinkedIn](https://www.linkedin.com/in/gustavo-antunes-borges-159977264)
+Gustavo · [LinkedIn](https://www.linkedin.com/in/gustavo-antunes-borges)
