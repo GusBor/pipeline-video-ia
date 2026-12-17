@@ -1,6 +1,6 @@
 # Pipeline de vídeo com IA
 
-Fluxo de produção de vídeos curtos e verticais (Reels, TikTok, Shorts) com modelos abertos rodando no ComfyUI, montados e finalizados no DaVinci Resolve. Faz parte do trabalho da **Bortech Audiovisual** na série de divulgação científica *Zoom Nisso!*.
+Fluxo de produção de vídeos curtos e verticais (Reels, TikTok, Shorts) com modelos abertos rodando no ComfyUI, montados e finalizados no DaVinci Resolve. Projeto pessoal, criado para produzir a série de divulgação científica *Zoom Nisso!*, dentro do meu projeto de audiovisual Bortech Audiovisual.
 
 O repositório tem o método, a tabela de prompts de um episódio completo e dois scripts em Python que tiram o trabalho repetitivo do processo.
 
@@ -80,4 +80,4 @@ pipeline-video-ia/
 ComfyUI · Wan 2.2 · Flux / Qwen-Image · DaVinci Resolve · Python
 
 ## Autor
-Gustavo · Bortech Audiovisual · [LinkedIn](https://www.linkedin.com/in/gustavo-antunes-borges-159977264)
+Gustavo · [LinkedIn](https://www.linkedin.com/in/gustavo-antunes-borges-159977264)
